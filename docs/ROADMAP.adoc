@@ -140,7 +140,7 @@ for `MoneyExpr` rather than writing a separate Oikos proof.
 
 == Estate cleanup — banned-language removal (Python)
 
-*Status:* in-progress. Last updated 2026-12-04. Four PRs are ready for review; two are merged.
+*Status:* in-progress. Last updated 2026-12-04. Three PRs are ready for review; three are merged.
 
 Python is banned estate-wide.
 Each repo gets one PR (opened as a draft) that replaces its Python file with Bash,
@@ -168,8 +168,8 @@ Nothing here is merged until the owner merges it.
 
 | smtp-notify-action
 | https://github.com/hyperpolymath/smtp-notify-action/pull/30[#30]
-| ready for review
-| `nntp-sink.py` replaced by a Rust fixture built by `nntp-sink.sh`.
+| merged
+| `nntp-sink.py` replaced by a Rust fixture built by `nntp-sink.sh`. The owner merged it on 2026-12-04.
 
 | wsl-compute-governor-dispatcher
 | https://github.com/hyperpolymath/wsl-compute-governor-dispatcher/pull/27[#27]
