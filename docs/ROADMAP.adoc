@@ -140,7 +140,7 @@ for `MoneyExpr` rather than writing a separate Oikos proof.
 
 == Estate cleanup — banned-language removal (Python)
 
-*Status:* in-progress. Last updated 2026-11-26. Five PRs are ready for review; one is merged.
+*Status:* in-progress. Last updated 2026-12-04. Four PRs are ready for review; two are merged.
 
 Python is banned estate-wide.
 Each repo gets one PR (opened as a draft) that replaces its Python file with Bash,
@@ -163,8 +163,8 @@ Nothing here is merged until the owner merges it.
 
 | proven-tests-and-benches
 | https://github.com/hyperpolymath/proven-tests-and-benches/pull/119[#119]
-| ready for review
-| Contract checker and report emitter ported to Rust. Review threads resolved. REUSE and Sonar reds are not from this PR.
+| merged
+| Contract checker and report emitter ported to Rust. The owner merged it on 2026-12-03 with two commits of their own on top.
 
 | smtp-notify-action
 | https://github.com/hyperpolymath/smtp-notify-action/pull/30[#30]
@@ -179,5 +179,5 @@ Nothing here is merged until the owner merges it.
 | excel-economic-numbers-tool
 | https://github.com/hyperpolymath/excel-economic-numbers-tool/pull/93[#93]
 | ready for review
-| `pyproject.toml` removed, and the Python steps in `integration-tests.yml`. Julia precompile failures are not from this PR. `actions.lock` and `mise.toml` still list Python.
+| `pyproject.toml` removed, and the Python steps in `integration-tests.yml`. `actions.lock` and `mise.toml` no longer list Python (another commit did that). The CI reds are not from this PR: Julia precompile, Docker, CodeQL cpp, Deno fmt and the setup-node lockfile.
 |===
